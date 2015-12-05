@@ -4,7 +4,7 @@ _Note: Be sure to preserve the Package folder's structure inside the Outlook Exc
 
 ![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/packagefolderhierarchy.png)
 
-#### Server, Preferences and Custom Message Properties
+### Server, Preferences and Custom Message Properties
 
 Locate the **Outlook Exchange Setup 5.0.scpt** AppleScript found in:  
 `Outlook Exchange Setup 5.0 > Package > ROOT > Library > Talking Moose Industries > Scripts`
@@ -31,3 +31,11 @@ You can customize more than properties in this section. Each property is a setti
 
 Most every property corresponds to an Exchange account setting in Outlook. You’ll find the **Accounts** pane under:  
 `Outlook > Preferences`
+
+#### Outlook authenticating using Kerberos
+
+Kerberos authenticated accounts use **Method:**_Kerberos_ with a Kerberos ID.
+
+#### Outlook authenticating using name and password
+
+Standard authenticated accounts use **Method:**_User Name and Password_.

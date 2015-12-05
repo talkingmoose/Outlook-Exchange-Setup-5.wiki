@@ -34,8 +34,20 @@ Most every property corresponds to an Exchange account setting in Outlook. Youâ€
 
 #### Outlook authenticating using Kerberos
 
-Kerberos authenticated accounts use **Method:**_Kerberos_ with a Kerberos ID.
+Kerberos authenticated accounts use **Method:** _Kerberos_ with a Kerberos ID.
+
+![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/kerberosauthentication.png)
+
+These properties in the AppleScript control Kerberos settings.
+
+| Left-Aligned  | Center Aligned  | Right Aligned |
+| :------------ |:---------------:| -----:|
+| col 3 is      | some wordy text | $1600 |
+| col 2 is      | centered        |   $12 |
+| zebra stripes | are neat        |    $1 |
 
 #### Outlook authenticating using name and password
 
-Standard authenticated accounts use **Method:**_User Name and Password_.
+Standard authenticated accounts use **Method:** _User Name and Password_.
+
+![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/standardauthentication.png)

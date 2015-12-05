@@ -5,4 +5,4 @@ Outlook Exchange Setup 5.0 is a set of scripts and plist files to help Mac admin
 
 Every company's network is different but the primary script should provide enough ideas for a novice scripter to adapt it for use in his or her network in just a few minutes.
 
-![Outlook password prompt](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0.wiki/images/passwordprompt.png)
+![Outlook password prompt](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/passwordprompt.png)

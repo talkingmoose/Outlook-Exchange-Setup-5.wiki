@@ -1,3 +1,1 @@
-Outlook Exchange Setup 5.0
-© Copyright 2008-2015 William Smith
-Licensed under: Attribution 4.0 International (CC BY 4.0)
+###### Documents and scripts in Outlook Exchange setup 5.0 are licensed by William Smith under a Creative Commons Attribution 4.0 International (CC BY 4.0)

@@ -13,3 +13,4 @@
 5. [Create a configuration profile](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Create-a-configuration-profile)
 6. [Test the setup](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Test-the-setup)
  1. [Install the configuration profile](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Install-the-configuration-profile)
+ 2. [Install the script files](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Install-the-script-files)

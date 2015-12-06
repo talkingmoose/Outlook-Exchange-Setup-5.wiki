@@ -98,4 +98,14 @@ Without Active Directory, Outlook Exchange Setup 5.0 must rely on information it
 | `domainName`  | `example.com` | Complete this only if not using Active Directory to get user information. The part of your organization's email address following the @ symbol. |
 | `emailFormat`  | `1` | When Active Directory is unavailable to determine a user's Email address, this script will attempt to parse it from the display name of the user's login.<br />Describe your organization's email format:<br />1: Email format is first.last<nolink>@domain.com<br />2: Email format is first<nolink>@domain.com<br />3: Email format is flast<nolink>@domain.com (first name initial plus last name)<br />4: Email format is shortName<nolink>@domain.com |
 | `displayName`  | `2` | Describe how the user's display name appears at the bottom of the menu when clicking the Apple menu (Log Out Joe Cool... or Log Out Cool, Joe...).<br />1: Display name appears as "Last, First"<br />2: Display name appears as "First Last" |
-| `domainPrefix`  |  | Append a NetBIOS domain name to the beginning of the user's short name. Be sure to use two backslashes when adding a name.<br />Example: Use "TALKINGMOOSE\\\" to set user name "TALKINGMOOSE\username" |
+| `domainPrefix`  |  | Optionally append a NetBIOS domain name to the beginning of the user's short name. Be sure to use two backslashes when adding a name.<br />Example: Use "TALKINGMOOSE\\\" to set user name "TALKINGMOOSE\username" |
+
+#### User Experience
+
+By default, the script requires no user interaction. However, if users need to specify a different email server from the standard server or they need to enter a custom email address, then set these properties to `true` to prompt them to verify their settings.
+
+| Property      | Setting          | Description     |
+| :------------ | :--------------- | :-------------- |
+| `verifyEMailAddress`  | `false` | If set to "true", a dialog asks the user to confirm his Email address. |
+| `verifyServerAddress`  | `false` | If set to "true", a dialog asks the user to confirm his Exchange server address. |
+| `displayDomainPrefix`  | `false` | If set to "true", the username appears as "DOMAIN\username". Otherwise, the username appears as "username". |

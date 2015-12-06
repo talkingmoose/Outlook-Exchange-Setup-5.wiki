@@ -9,3 +9,4 @@
  5. [For non Active Directory users](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/For-non-Active-Directory-users)
  6. [User Experience](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/User-Experience)
  7. [The rest of the script](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/The-rest-of-the-script)
+ 8. [Save the script](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Save-the-script)

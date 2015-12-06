@@ -15,4 +15,4 @@ If you'd like your configuration profile to reflect your organization's name, us
 
 ![Custom settings payload](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/customsettingspayload.png)
 
-If you don't have an MDM, use a tool such as mcxToProfile (https://github.com/timsutton/mcxToProfile) or similar tool to create the .mobileconfig file.
+If you don't have an MDM, use a tool such as [mcxToProfile](https://github.com/timsutton/mcxToProfile) or similar tool to create the .mobileconfig file.

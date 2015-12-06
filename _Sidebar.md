@@ -17,3 +17,4 @@
  3. [Install the launch agent](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Install-the-launch-agent)
  4. [Install Office 2016 for Mac](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Install-Office-2016-for-Mac)
  5. [Create a test user](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Create-a-test-user)
+ 6. [Test Outlook](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Test-Outlook)

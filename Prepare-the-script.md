@@ -44,7 +44,7 @@ Kerberos authenticated accounts use **Method:** _Kerberos_ with a Kerberos ID.
 
 The script queries Active Directory for the Kerberos ID.
 
-![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/kerberosauthentication.png)
+![Exchange account using Kerberos authentication](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/kerberosauthentication.png)
 
 Standard authenticated accounts use **Method:** _User Name and Password_.
 
@@ -54,7 +54,7 @@ Standard authenticated accounts use **Method:** _User Name and Password_.
 
 The script queries the Mac for the user name. Outlook prompts the user for a password when connecting to Exchange.
 
-![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/standardauthentication.png)
+![Exchange account using standard authentication](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/standardauthentication.png)
 
 #### Exchange Server
 
@@ -79,7 +79,7 @@ Basic server information includes the following properties. Adjust addresses, po
 | `DirectoryServerMaximumResults `  | `1000` | When searching the Global Catalog server this number determines the maximum number of entries to display. |
 | `DirectoryServerSearchBase`  |   | Example: `cn=users,dc=domain,dc=com`<br />Usually, this is empty. |
 
-![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/exchangeanddirectoryserversettings.png)
+![Exchange and Directory server settings](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/exchangeanddirectoryserversettings.png)
 
 #### For Active Directory users
 
@@ -118,4 +118,24 @@ The next settings may provide a better user experience. Be sure to customize the
 | `hideOnMyComputerFolders`  | `false` | If set to "true", hides local folders. A single Exchange account should do this by default. |
 | `unifiedInbox`  | `false` | If set to "true", turns on the Group Similar Folders feature in Outlook menu > Preferences > General. |
 | `disableAutodiscover`  | `false` | If set to "true", disables Autodiscover functionality for the Exchange account. Not recommended for mobile devices that may connect to an internal Exchange server address and connect to a different external Exchange server address. |
-| `errorMessage`  | `Outlook's setup for your Exchange account failed. Please contact the Help Desk for assistance.` | Customize this error message for your users in case their account setup fails |
+| `errorMessage`  | `Outlook's setup for your Exchange account failed. Please contact the Help Desk for assistance.` | Customize this error message for your users in case an account setup fails |
+
+#### The rest of the script
+
+The rest of the script requires no modifications unless the Mac administrator chooses to augment its function. If left as-is then it will proceed to:
+
+1. Determine the user name and display name of the current user.
+2. Determine the current user’s email address by using dscl to query Active Directory or parsing it from local account information.
+3. Ask the user to verify his or her email address and short name if those options are enabled.
+4. Configure the Exchange account.
+5. Enable Kerberos, if that option is enabled, and set the principal name as short@kerberosRealm.
+6. Populate the Me Contact record with the user’s data gathered from Active Directory.
+7. Alert the user when an error occurs.
+
+#### Save the script
+
+Save the script as **File Format: Script** with name **Outlook Exchange Setup 5.0.scpt**. Users do not directly interact with this script.
+
+![Save the script as Outlook Exchange Setup 5.0.scpt](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/savethescript.png)
+
+Note: If you change the name of this script file or its path, be sure to update the name in the OutlookExchangeSetupLaunchAgent.sh shell script.

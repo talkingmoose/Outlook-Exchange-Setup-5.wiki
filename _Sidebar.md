@@ -3,3 +3,4 @@
 3. [How it works](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/How-it-works)
 4. [Prepare the script](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Prepare-the-script)
  1. [Authentication](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Authentication)
+ 2. [Exchange Server](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Exchange-Server)

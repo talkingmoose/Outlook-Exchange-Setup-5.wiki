@@ -31,11 +31,3 @@ Each **property** in this section is a setting or preference the script uses whe
 
 You'll find the **Accounts** pane under:  
 `Outlook > Preferences`
-
-#### Save the script
-
-Save the script as **File Format: Script** with name **Outlook Exchange Setup 5.0.scpt**. Users do not directly interact with this script.
-
-![Save the script as Outlook Exchange Setup 5.0.scpt](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/savethescript.png)
-
-Note: If you change the name of this script file or its path, be sure to update the name in the OutlookExchangeSetupLaunchAgent.sh shell script.

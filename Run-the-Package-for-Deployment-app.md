@@ -3,15 +3,15 @@ Locate the **Package for Deployment** app in:
 
 Double-click the app and follow the prompts.
 
-First, name your installer. Click the Next button.
+First, name your installer. Click the **Next** button.
 
 ![Name your installer](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/nameyourinstaller.png)
 
-Enter an identifier for your package. By default, the app takes the installer name and prepends a reverse domain name to the beginning. Follow the same naming convention and replace "net.talkingmoose" with the reverse domain name of your organization. Click the Next button.
+Enter an identifier for your package. By default, the app takes the installer name and prepends a reverse domain name to the beginning. Follow the same naming convention and replace "net.talkingmoose" with the reverse domain name of your organization. Click the **Next** button.
 
 ![specify your package identifier](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/nameyourpackageidentifier.png)
 
-Finally, provide a version number for your installer. This only appears in the package receipt but may be useful for other tools to help you identify the version of installer you've deployed to systems. Click the Build button.
+Finally, provide a version number for your installer. This only appears in the package receipt but may be useful for other tools to help you identify the version of installer you've deployed to systems. Click the **Build** button.
 
 ![Specify your package version](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/assignaversion.png)
 

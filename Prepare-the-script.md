@@ -4,29 +4,33 @@ _Note: Be sure to preserve the Package folder's structure inside the Outlook Exc
 
 ![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/packagefolderhierarchy.png)
 
-#### Authentication
+#### Server, Preferences and Custom Message Properties
 
-Outlook supports two types of user authentication with Exchange: **Kerberos** or **User Name and Password**. Choose the authentication method that works best in your environment.
+Locate the **Outlook Exchange Setup 5.0.scpt** AppleScript found in:  
+`Outlook Exchange Setup 5.0 > Package > ROOT > Library > Talking Moose Industries > Scripts`
 
-Kerberos authenticated accounts use **Method:** _Kerberos_ with a Kerberos ID.
+Double-click the AppleScript to open it in the **Script Editor** app found in:  
+`Applications > Utilities`
 
-| Property      | Setting          | Description     |
-| :------------ | :--------------- | :-------------- |
-| `useKerberos` | `true`           | Set this to true only if Macs in your environment are bound to Active Directory and your network is properly configured. |
+The beginning of the script contains comments for the reader between a set of `(*` and `*)` markers. Everything between these markers is ignored when the script is executed.
 
-The script queries Active Directory for the Kerberos ID.
+Throughout the script are additional comments beginning with  `--` (double-hyphens or multiple hyphens). These are also comments and the script ignores them too.
 
-![Exchange account using Kerberos authentication](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/kerberosauthentication.png)
+The only section you need to customize is between:  
+`--------------------------------------------`  
+`-- Begin network, server and preferences`  
+`--------------------------------------------`  
 
-Standard authenticated accounts use **Method:** _User Name and Password_.
+and  
 
-| Property      | Setting          | Description     |
-| :------------ | :--------------- | :-------------- |
-| `useKerberos` | `false`          | Set this to true only if Macs in your environment are bound to Active Directory and your network is properly configured. |
+`--------------------------------------------`  
+`-- End network, server and preferences`  
+`--------------------------------------------`
 
-The script queries the Mac for the user name. Outlook prompts the user for a password when connecting to Exchange.
+Each **property** in this section is a setting or preference the script uses when run. The property names reflect their purposes and include descriptions below each one. Most every property corresponds to an Exchange account setting in Outlook.
 
-![Exchange account using standard authentication](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/standardauthentication.png)
+You'll find the **Accounts** pane under:  
+`Outlook > Preferences`
 
 #### Exchange Server
 

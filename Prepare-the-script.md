@@ -80,3 +80,22 @@ Basic server information includes the following properties. Adjust addresses, po
 | `DirectoryServerSearchBase`  |   | Example: `cn=users,dc=domain,dc=com`<br />Usually, this is empty. |
 
 ![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/exchangeanddirectoryserversettings.png)
+
+#### For Active Directory users
+
+Outlook Exchange Setup 5.0 works best when run on Macs bound to Active Directory. It can retrieve all user information from a user's AD account. Therefore, it has only one property to set.
+
+| Property      | Setting          | Description     |
+| :------------ | :--------------- | :-------------- |
+| `getUserInformationFromActiveDirectory`  | `true` | If Macs are bound to Active Directory they can probably use dscl to return the current user's email address, phone number, title, etc. Use Active Directory when possible, otherwise complete the next section. |
+
+#### For non Active Directory users
+
+Without Active Directory, Outlook Exchange Setup 5.0 must rely on information it can gather from the current OS X user account. It must correctly concatenate parts of that information to make a best effort guess to determine the user's email address.
+
+| Property      | Setting          | Description     |
+| :------------ | :--------------- | :-------------- |
+| `domainName`  | `example.com` | Complete this only if not using Active Directory to get user information. The part of your organization's email address following the @ symbol. |
+| `emailFormat`  | `1` | When Active Directory is unavailable to determine a user's Email address, this script will attempt to parse it from the display name of the user's login.<br />Describe your organization's email format:<br />1: Email format is first.last<nolink>@domain.com<br />2: Email format is first<nolink>@domain.com<br />3: Email format is flast<nolink>@domain.com (first name initial plus last name)<br />4: Email format is shortName<nolink>@domain.com |
+| `displayName`  | `2` | Describe how the user's display name appears at the bottom of the menu when clicking the Apple menu (Log Out Joe Cool... or Log Out Cool, Joe...).<br />1: Display name appears as "Last, First"<br />2: Display name appears as "First Last" |
+| `domainPrefix`  |  | Append a NetBIOS domain name to the beginning of the user's short name.<br />Be sure to use two backslashes when adding a name.<br />Example: Use "TALKINGMOOSE\\" to set user name "TALKINGMOOSE\username" |

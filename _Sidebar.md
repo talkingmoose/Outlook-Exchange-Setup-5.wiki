@@ -11,3 +11,4 @@
  7. [The rest of the script](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/The-rest-of-the-script)
  8. [Save the script](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Save-the-script)
 5. [Create a configuration profile](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Create-a-configuration-profile)
+6. [Test the setup](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Test-the-setup)

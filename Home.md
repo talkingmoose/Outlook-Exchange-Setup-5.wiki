@@ -1,4 +1,6 @@
-## Introduction
+## Outlook Exchange Setup 5.0 Administrator's Guide
+
+### Introduction
 
 Adding an Exchange account to Microsoft Outlook 2016 for Mac is not always easy for the typical end-user. A properly configured network will help Outlook connect using Exchange’s Autodiscover feature but that’s not always available.
 

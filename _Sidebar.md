@@ -5,3 +5,4 @@
  1. [Authentication](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Authentication)
  2. [Exchange Server](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Exchange-Server)
  3. [Directory Server](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Directory-Server)
+ 4. [For Active Directory Users](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/For-Active-Directory-users)

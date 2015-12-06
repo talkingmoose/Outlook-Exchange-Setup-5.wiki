@@ -32,14 +32,6 @@ Each **property** in this section is a setting or preference the script uses whe
 You'll find the **Accounts** pane under:  
 `Outlook > Preferences`
 
-#### For Active Directory users
-
-Outlook Exchange Setup 5.0 works best when run on Macs bound to Active Directory. It can retrieve all user information from a user's AD account. Therefore, it has only one property to set.
-
-| Property      | Setting          | Description     |
-| :------------ | :--------------- | :-------------- |
-| `getUserInformationFromActiveDirectory`  | `true` | If Macs are bound to Active Directory they can probably use dscl to return the current user's email address, phone number, title, etc. Use Active Directory when possible, otherwise complete the next section. |
-
 #### For non Active Directory users
 
 Without Active Directory, Outlook Exchange Setup 5.0 must rely on information it can gather from the current OS X user account. It must correctly concatenate parts of that information to make a best effort guess to determine the user's email address.

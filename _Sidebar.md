@@ -7,3 +7,4 @@
  3. [Directory Server](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Directory-Server)
  4. [For Active Directory Users](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/For-Active-Directory-users)
  5. [For Non Active Directory Users](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/For-non-Active-Directory-users)
+ 6. [User Experience](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/User-Experience)

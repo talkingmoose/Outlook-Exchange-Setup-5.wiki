@@ -7,7 +7,7 @@
 * Replaced script for collecting files with a new script to package the setup script, launchd agent and configuration profiles.
 * Updated suggested instructions for deployment.
 * Added new code to retrieve more information from Active Directory to better populate the Me Contact record.
-* Added new code to retrieve Kerberos information from Active Directory rather than contruct it.
+* Added new code to retrieve Kerberos information from Active Directory rather than construct it.
 * Cleaned some dialogs and messaging a user may see during setup.
 * Clarified some instructions for administrators preparing the script.
 * Added more error checking.

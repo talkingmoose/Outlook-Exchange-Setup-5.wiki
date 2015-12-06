@@ -32,17 +32,6 @@ Each **property** in this section is a setting or preference the script uses whe
 You'll find the **Accounts** pane under:  
 `Outlook > Preferences`
 
-#### For non Active Directory users
-
-Without Active Directory, Outlook Exchange Setup 5.0 must rely on information it can gather from the current OS X user account. It must correctly concatenate parts of that information to make a best effort guess to determine the user's email address.
-
-| Property      | Setting          | Description     |
-| :------------ | :--------------- | :-------------- |
-| `domainName`  | `example.com` | Complete this only if not using Active Directory to get user information. The part of your organization's email address following the @ symbol. |
-| `emailFormat`  | `1` | When Active Directory is unavailable to determine a user's Email address, this script will attempt to parse it from the display name of the user's login.<br />Describe your organization's email format:<br />1: Email format is first.last<nolink>@domain.com<br />2: Email format is first<nolink>@domain.com<br />3: Email format is flast<nolink>@domain.com (first name initial plus last name)<br />4: Email format is shortName<nolink>@domain.com |
-| `displayName`  | `2` | Describe how the user's display name appears at the bottom of the menu when clicking the Apple menu (Log Out Joe Cool... or Log Out Cool, Joe...).<br />1: Display name appears as "Last, First"<br />2: Display name appears as "First Last" |
-| `domainPrefix`  |  | Optionally append a NetBIOS domain name to the beginning of the user's short name. Be sure to use two backslashes when adding a name.<br />Example: Use "TALKINGMOOSE\\\" to set user name "TALKINGMOOSE\username" |
-
 #### User Experience
 
 By default, the script requires no user interaction. However, if users need to specify a different email server from the standard server or they need to enter a custom email address, then set these properties to "true" to prompt them to verify their settings.

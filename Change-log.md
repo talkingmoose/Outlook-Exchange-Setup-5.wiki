@@ -1,3 +1,7 @@
+**5.1.0**
+
+* Added commands in AppleScript to set Outlook as the default mail, calendar and contacts application.
+
 **5.0.0**
 
 * Moved PDF documentation to GitHub Wiki.

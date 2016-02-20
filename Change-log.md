@@ -1,3 +1,8 @@
+**5.2.0**
+
+* Set all file names to use "5" instead of "5.x.x" verison numbers except for the AppleScript itself. This should make updating the package easier going forward.
+* Added logging! Finally, right!? The AppleScript stores setup logs in ~/Library/Logs/OutlookExchangeSetup5.log.
+
 **5.1.0**
 
 * Added commands in AppleScript to set Outlook as the default mail, calendar and contacts application.

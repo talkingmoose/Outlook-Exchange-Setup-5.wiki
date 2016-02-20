@@ -1,4 +1,4 @@
-Without Active Directory, Outlook Exchange Setup 5.0 must rely on information it can gather from the current OS X user account. It must correctly concatenate parts of that information to make a best effort guess to determine the user's email address.
+Without Active Directory, Outlook Exchange Setup 5 must rely on information it can gather from the current OS X user account. It must correctly concatenate parts of that information to make a best effort guess to determine the user's email address.
 
 | Property      | Setting          | Description     |
 | :------------ | :--------------- | :-------------- |

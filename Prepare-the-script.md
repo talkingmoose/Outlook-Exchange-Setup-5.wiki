@@ -1,13 +1,13 @@
-This section guides you through configuring the Outlook Exchange Setup 5.0 files.
+This section guides you through configuring the Outlook Exchange Setup 5 files.
 
-_Note: Be sure to preserve the Package folder's structure inside the Outlook Exchange Setup 5.0 folder you downloaded. It's designed to facilitate creating an Apple Installer package for deployment._
+_Note: Be sure to preserve the Package folder's structure inside the Outlook Exchange Setup 5 folder you downloaded. It's designed to facilitate creating an Apple Installer package for deployment._
 
-![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/packagefolderhierarchy.png)
+![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/packagefolderhierarchy.png)
 
 #### Server, Preferences and Custom Message Properties
 
-Locate the **Outlook Exchange Setup 5.0.scpt** AppleScript found in:  
-`Outlook Exchange Setup 5.0 > Package > ROOT > Library > Talking Moose Industries > Scripts`
+Locate the **Outlook Exchange Setup 5.2.0.scpt** AppleScript found in:  
+`Outlook Exchange Setup 5 > Package > ROOT > Library > Talking Moose Industries > Scripts`
 
 Double-click the AppleScript to open it in the **Script Editor** app found in:  
 `Applications > Utilities`

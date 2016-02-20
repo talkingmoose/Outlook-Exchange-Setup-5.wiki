@@ -2,8 +2,8 @@ Use a configuration profile to disable Outlook’s first run windows. This takes
 
 #### Upload the plist
 
-Locate the Extras folder inside the Outlook Exchange Setup 5.0 folder. It contains four configuration profiles (.mobileconfig) and five property list (.plist) files for your reference. A pre-created Microsoft_Outlook_2016_First_Run.mobileconfig is already in:  
-`Outlook Exchange Setup 5.0 > Package > ROOT > private > tmp > Outlook Exchange Setup 5.0`
+Locate the Extras folder inside the Outlook Exchange Setup 5 folder. It contains four configuration profiles (.mobileconfig) and five property list (.plist) files for your reference. A pre-created Microsoft_Outlook_2016_First_Run.mobileconfig is already in:  
+`Outlook Exchange Setup 5 > Package > ROOT > private > tmp > Outlook Exchange Setup 5`
 
 Use it or create your own using the com.microsoft.Outlook.plist file.
 
@@ -11,8 +11,8 @@ Feel free to use the included configuration profiles. Keep in mind they will not
 
 If you'd like your configuration profile to reflect your organization's name, use a Mobile Device Management (MDM) server such as Apple’s Profile Manager or JAMF Software’s Casper Suite, to create a new profile with a custom payload. Upload the com.microsoft.Outlook.plist file to the custom payload. (Optionally, upload any of the other plist files from the Extras folder for Excel, PowerPoint and Word to disable their first run windows. These aren't required but provided as a convenience.)
 
-![General payload](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/generalpayload.png)
+![General payload](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/generalpayload.png)
 
-![Custom settings payload](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5.0/images/customsettingspayload.png)
+![Custom settings payload](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/customsettingspayload.png)
 
 If you don't have an MDM, use a tool such as [mcxToProfile](https://github.com/timsutton/mcxToProfile) or similar tool to create the .mobileconfig file.

@@ -22,4 +22,4 @@
  1. [Run the Package for Deployment app](/talkingmoose/Outlook-Exchange-Setup-5/wiki/Run-the-Package-for-Deployment-app)
 8. [Logging](/talkingmoose/Outlook-Exchange-Setup-5/wiki/Logging)
 
-[Change log](/talkingmoose/Outlook-Exchange-Setup-5.0/wiki/Change-log)
+[Change log](/talkingmoose/Outlook-Exchange-Setup-5/wiki/Change-log)

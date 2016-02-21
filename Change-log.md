@@ -1,3 +1,8 @@
+**5.2.1**
+
+* Updated copyright dates to 2016.
+* Added logging commands to the OutlookExchangeSetupLaunchAgent.sh script. The shell script stores setup logs in ~/Library/Logs/OutlookExchangeSetup5.log (same as the AppleScript).
+
 **5.2.0**
 
 * Set all file names to use "5" instead of "5.x.x" verison numbers except for the AppleScript itself. This should make updating the package easier going forward.

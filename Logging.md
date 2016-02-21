@@ -4,6 +4,8 @@ During the Exchange account setup, the **Outlook Exchange Setup 5.2.1.scpt** or 
 
 **Example log**
 
+This section verifies the **/Library/Talking Moose Industries/Scripts/OutlookExchangeSetupLaunchAgent.sh** script has identified the user has not yet launched Outlook and created a launch agent to watch for its first run.
+
 ```
 2/21/16 12:56:34 PM	Folder "/Users/mmoose/Library/Group Containers/UBF8T346G9.Office" does not exist.
 2/21/16 12:56:34 PM	Create folder "/Users/mmoose/Library/Group Containters/UBF8T346G9.Office": Successful.
@@ -12,7 +14,11 @@ During the Exchange account setup, the **Outlook Exchange Setup 5.2.1.scpt** or 
 2/21/16 12:56:34 PM	Create launch agent "/Users/mmoose/Library/LaunchAgents/net.talkingmoose.OutlookExchangeSetup5.plist": Successful.
 2/21/16 12:56:34 PM	Set launch agent permissions to 644 (-rw-r--r--): Successful.
 2/21/16 12:56:34 PM	Load launch agent: Successful.
+```
 
+This section details the settings from the **Outlook Exchange Setup 5.2.1.scpt** AppleScript, the current user information gathered from the computer and/or Active Directory, account creation and script cleanup processes.
+
+```
 2/21/16 12:58:06 PM	Starting Exchange account setup...
 2/21/16 12:58:06 PM	Script: Outlook Exchange Setup 5.2.1
 
@@ -58,8 +64,6 @@ During the Exchange account setup, the **Outlook Exchange Setup 5.2.1.scpt** or 
 
 2/21/16 12:58:08 PM	Set Group Similar Folders to false: Successful.
 2/21/16 12:58:08 PM	Set Hide On My Computer Folders to true: Successful.
-2/21/16 12:58:10 PM	User verified email address as mmoose@talkingmoose.net.
-2/21/16 12:58:11 PM	User verified server address as outlook.office365.com.
 2/21/16 12:58:11 PM	Create Exchange account: Successful.
 2/21/16 12:58:11 PM	Populate Me Contact information: Successful.
 2/21/16 12:58:11 PM	Set Outlook as default mail, calendar and contacts application: Successful.

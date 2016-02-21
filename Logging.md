@@ -4,7 +4,7 @@ During the Exchange account setup, the **Outlook Exchange Setup 5.2.1.scpt** or 
 
 **Example log**
 
-This section verifies the **OutlookExchangeSetupLaunchAgent.sh** script has run at login and identified the user has not yet launched Outlook It then created a launch agent to watch for Outlook's first run.
+This section verifies the **OutlookExchangeSetupLaunchAgent.sh** script has run at login and identified the user has not yet launched Outlook. It then created a launch agent to watch for Outlook's first run.
 
 ```
 2/21/16 12:56:34 PM	Folder "/Users/mmoose/Library/Group Containers/UBF8T346G9.Office" does not exist.
@@ -16,7 +16,7 @@ This section verifies the **OutlookExchangeSetupLaunchAgent.sh** script has run 
 2/21/16 12:56:34 PM	Load launch agent: Successful.
 ```
 
-This section details the settings from the **Outlook Exchange Setup 5.2.1.scpt** AppleScript, the current user information gathered from the computer and/or Active Directory, account creation and script cleanup processes.
+This section verifies Outlook was launched. It details the settings from the **Outlook Exchange Setup 5.2.1.scpt** AppleScript, the current user information gathered from the computer and/or Active Directory, account creation and script cleanup processes.
 
 ```
 2/21/16 12:58:06 PM	Starting Exchange account setup...

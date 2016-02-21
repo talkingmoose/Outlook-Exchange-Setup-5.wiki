@@ -1,4 +1,4 @@
-During account setup, the Outlook Exchange Setup 5 logs information to the user's Logs folder:
+During account setup, Outlook Exchange Setup 5 logs information to the user's Logs folder:
 
 `Macintosh HD > Users > homefolder > Library > Logs > OutlookExchangeSetup5.log`
 

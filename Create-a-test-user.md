@@ -1,3 +1,3 @@
-If your Mac is not bound to Active Directory, then open the **Users & Groups** pane of System Preferences and create a new local test user with a full name and short name. Be sure to adjust the **Outlook Exchange Setup 5.2.0.scpt** AppleScript's properties accordingly. Log in as the test user.
+If your Mac is not bound to Active Directory, then open the **Users & Groups** pane of System Preferences and create a new local test user with a full name and short name. Be sure to adjust the **Outlook Exchange Setup 5.2.1.scpt** AppleScript's properties accordingly. Log in as the test user.
 
-If your Mac is bound to Active Directory, then log in with a test Active Directory account. Be sure to adjust the **Outlook Exchange Setup 5.2.0.scpt** AppleScript's properties to use Active Directory for user information.
+If your Mac is bound to Active Directory, then log in with a test Active Directory account. Be sure to adjust the **Outlook Exchange Setup 5.2.1.scpt** AppleScript's properties to use Active Directory for user information.

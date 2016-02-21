@@ -4,7 +4,7 @@ During the Exchange account setup, the **Outlook Exchange Setup 5.2.1.scpt** or 
 
 **Example log**
 
-This section verifies the **/Library/Talking Moose Industries/Scripts/OutlookExchangeSetupLaunchAgent.sh** script has identified the user has not yet launched Outlook and created a launch agent to watch for its first run.
+This section verifies the **OutlookExchangeSetupLaunchAgent.sh** script has identified the user has not yet launched Outlook and created a launch agent to watch for its first run.
 
 ```
 2/21/16 12:56:34 PM	Folder "/Users/mmoose/Library/Group Containers/UBF8T346G9.Office" does not exist.

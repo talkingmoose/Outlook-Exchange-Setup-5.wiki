@@ -16,11 +16,11 @@ This section verifies the **OutlookExchangeSetupLaunchAgent.sh** script has run 
 2/21/16 12:56:34 PM	Load launch agent: Successful.
 ```
 
-This section verifies Outlook was launched. It details the settings from the **Outlook Exchange Setup 5.2.1.scpt** AppleScript, the current user information gathered from the computer and/or Active Directory, account creation and script cleanup processes.
+This section verifies Outlook was launched. It details the settings from the **Outlook Exchange Setup 5.3.0.scpt** AppleScript, the current user information gathered from the computer and/or Active Directory, account creation and script cleanup processes.
 
 ```
 2/21/16 12:58:06 PM	Starting Exchange account setup...
-2/21/16 12:58:06 PM	Script: Outlook Exchange Setup 5.2.1
+2/21/16 12:58:06 PM	Script: Outlook Exchange Setup 5.3.0
 
 2/21/16 12:58:06 PM	Setup properties...
 2/21/16 12:58:06 PM	Use Kerberos: true

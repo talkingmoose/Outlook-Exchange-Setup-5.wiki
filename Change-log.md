@@ -1,3 +1,8 @@
+**5.3.0**
+
+* Setting Outlook to work offline during account setup and then online after account setup. This may resolve an issue where users are prompted for their Exchange password but Outlook does not connect to the server and restarting Outlook is the only way to start account synchronization.
+* Added logging commands to the OutlookExchangeSetupLaunchAgent.sh script. After account setup, some folders and files should already exist while others shouldn't. Additional logging documents which files and folders exist where the script already thinks an Exchange account is configured.
+
 **5.2.1**
 
 * Updated copyright dates to 2016.

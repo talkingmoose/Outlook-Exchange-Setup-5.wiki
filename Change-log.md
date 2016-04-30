@@ -1,3 +1,10 @@
+**5.4.0**
+* Modified Package for Deployment app to reference Installer.app icon differently to avoid launching Installer.
+* Modified Package for Deployment app to remove "Install" from default package name.
+* Modified postinstall script to not load the net.talkingmoose.OutlookExchangeSetupLaunchAgent.plist if installer is running under root (e.g. sudo -s).
+* Modified postinstall script to use full paths to binaries for added security.
+* Modified Outlook Exchange Setup 5.4.0.scpt script to set Outlook to work offline before account setup and then work online after account setup. This may help with Outlook not accepting the initial password when prompted, requiring the user to restart Outlook.
+
 **5.3.0**
 
 * Setting Outlook to work offline during account setup and then online after account setup. This may resolve an issue where users are prompted for their Exchange password but Outlook does not connect to the server and restarting Outlook is the only way to start account synchronization.

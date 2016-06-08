@@ -1,4 +1,4 @@
-1. Locate the **Outlook Exchange Setup 5.2.1.scpt** AppleScript found in:  
+1. Locate the **Outlook Exchange Setup 5.4.0.scpt** AppleScript found in:  
 `Outlook Exchange Setup 5 > Package > ROOT >  Library > Talking Moose Industries > Scripts`  
 
 2. Open the script in the **Script Editor** app and modify each property in the Begin network, server and preferences section of the script. Save and close the script when done.

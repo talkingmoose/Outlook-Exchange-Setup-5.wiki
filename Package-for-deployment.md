@@ -6,7 +6,7 @@ The **Package for Deployment** app bundled with **Outlook Exchange Setup 5** cre
 * munki
 * Any deployment system that supports Apple Installer packages
 
-Note: The **Package for Deployment" app may display a message that it cannot find the ROOT and Scripts folders.
+Note: The **Package for Deployment** app may display a message that it cannot find the ROOT and Scripts folders.
 
 ![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/rootfoldernotfoundpng.png)
 

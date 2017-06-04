@@ -1,5 +1,7 @@
 Use a configuration profile to disable Outlook’s first run windows. This takes the user directly to Outlook's Main Window and lets the script proceed with configuring the Exchange account without interference.
 
+Note: Office 365 customers should remove the `kSubUIAppCompletedFirstRunSetup1507` key and its value from the configuration profile to allow users to activate Office. Once activated, the script will proceed with the setup.
+
 #### Upload the plist
 
 Locate the Extras folder inside the Outlook Exchange Setup 5 folder. It contains four configuration profiles (.mobileconfig) and five property list (.plist) files for your reference. A pre-created Microsoft_Outlook_2016_First_Run.mobileconfig is already in:  

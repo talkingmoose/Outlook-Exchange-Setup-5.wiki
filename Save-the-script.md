@@ -1,4 +1,4 @@
-Save the script as **File Format: Script** with name **Outlook Exchange Setup 5.4.0.scpt**. Users do not directly interact with this script.
+Save the script as **File Format: Script** with name **Outlook Exchange Setup 5.5.0.scpt**. Users do not directly interact with this script.
 
 ![Save the script as Outlook Exchange Setup 5.2.1.scpt](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/savethescript.png)
 

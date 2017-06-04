@@ -7,7 +7,7 @@ Outlook should prompt the user for his or her Exchange account password.
 Choose:  
 `Outlook > Preferences > General`
 
-Verify whether **Group similar folders, such as Inboxes, from different accounts** matches your setting in the **Outlook Exchange Setup 5.4.0.scpt** AppleScript for the **unifiedInbox** property. Also verify **Hide On My Computer folders** matches your setting for the **hideOnMyComputerFolders** property.
+Verify whether **Group similar folders, such as Inboxes, from different accounts** matches your setting in the **Outlook Exchange Setup 5.5.0.scpt** AppleScript for the **unifiedInbox** property. Also verify **Hide On My Computer folders** matches your setting for the **hideOnMyComputerFolders** property.
 
 ![General preferences](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/generalpreferences.png)
 

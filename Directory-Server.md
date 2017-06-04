@@ -1,5 +1,7 @@
 Basic server information includes the following properties. Adjust addresses, port numbers and other items as needed.
 
+Office 365 customers generally do not need to set any directory server information.
+
 | Property      | Setting          | Description     |
 | :------------ | :--------------- | :-------------- |
 | `DirectoryServer`  | `gc.example.com` | Address of an internal Global Catalog server<br />(a type of Windows domain controller).<br />The LDAP server in a Windows network will be a Global Catalog server,<br />which is separate from the Exchange Server. |

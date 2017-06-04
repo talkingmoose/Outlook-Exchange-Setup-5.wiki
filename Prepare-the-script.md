@@ -6,7 +6,7 @@ _Note: Be sure to preserve the Package folder's structure inside the Outlook Exc
 
 #### Server, Preferences and Custom Message Properties
 
-Locate the **Outlook Exchange Setup 5.4.0.scpt** AppleScript found in:  
+Locate the **Outlook Exchange Setup 5.5.0.scpt** AppleScript found in:  
 `Outlook Exchange Setup 5 > Package > ROOT > Library > Talking Moose Industries > Scripts`
 
 Double-click the AppleScript to open it in the **Script Editor** app found in:  

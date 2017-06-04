@@ -1,4 +1,13 @@
+**5.5.0**
+
+* Added new property "useEmailForUsername" for Office 365 and similar mail systems where the username is the same as the email address.
+* Changed LDAP lookup to use "/Search" instead of "/Active Directory/NETBIOSDOMAIN/All Domains". Eliminates the need for discovering NetBIOS domain name and simplifies the script.
+* Changed LDAP lookup to use "mail" instead of "EMailAddress" for better compatibility with different systems.
+* Fixed a bug that set using Autodiscover to "true" when choosing false and setting it to "false" whenever choose true. Now, enabling Autodiscover (setting it to true) enables downloading the Offline Address Book (OAB).
+* Fixed a bug preventing LDAP lookups for usernames that included spaces.
+
 **5.4.0**
+
 * Modified Package for Deployment app to reference Installer.app icon differently to avoid launching Installer.
 * Modified Package for Deployment app to remove "Install" from default package name.
 * Modified postinstall script to not load the net.talkingmoose.OutlookExchangeSetupLaunchAgent.plist if installer is running under root (e.g. sudo -s).

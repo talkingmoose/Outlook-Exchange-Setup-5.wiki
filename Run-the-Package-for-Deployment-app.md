@@ -18,3 +18,9 @@ Finally, provide a version number for your installer. This only appears in the p
 After packaging, click the **Show Package** button to reveal your newly created installer. You'll find it in the same folder as the **Package for Deployment** app.
 
 ![Show your package](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/showpackage.png)
+
+Note: The **Package for Deployment** app may display a message that it cannot find the ROOT and Scripts folders.
+
+![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/rootfoldernotfoundpng.png)
+
+Work around this issue by moving the **Package for Deployment** app out of the Package folder to a new location such as Desktop. Run the app again and navigate back to the Package folder. Choose this location while displaying the ROOT and Scripts folders.

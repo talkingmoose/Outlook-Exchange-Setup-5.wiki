@@ -1,6 +1,7 @@
 **5.5.0**
 
 * Added new property "useEmailForUsername" for Office 365 and similar mail systems where the username is the same as the email address.
+* Added instructions for organizations using Office 365.
 * Changed LDAP lookup to use "/Search" instead of "/Active Directory/NETBIOSDOMAIN/All Domains". Eliminates the need for discovering NetBIOS domain name and simplifies the script.
 * Changed LDAP lookup to use "mail" instead of "EMailAddress" for better compatibility with different systems.
 * Fixed a bug that set using Autodiscover to "true" when choosing false and setting it to "false" whenever choose true. Now, enabling Autodiscover (setting it to true) enables downloading the Offline Address Book (OAB).

@@ -4,7 +4,7 @@
 * Added instructions for organizations using Office 365.
 * Changed LDAP lookup to use "/Search" instead of "/Active Directory/NETBIOSDOMAIN/All Domains". Eliminates the need for discovering NetBIOS domain name and simplifies the script.
 * Changed LDAP lookup to use "mail" instead of "EMailAddress" for better compatibility with different systems.
-* Fixed a bug that set using Autodiscover to "true" when choosing false and setting it to "false" whenever choose true. Now, enabling Autodiscover (setting it to true) enables downloading the Offline Address Book (OAB).
+* Fixed a bug that set using Autodiscover to "true" when choosing false and set it to "false" whenever choosing true. Now, enabling Autodiscover (setting it to true) enables downloading the Offline Address Book (OAB).
 * Fixed a bug preventing LDAP lookups for usernames that included spaces.
 
 **5.4.0**

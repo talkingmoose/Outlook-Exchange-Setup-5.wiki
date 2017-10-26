@@ -11,7 +11,7 @@ Use it or create your own using the com.microsoft.Outlook.plist file.
 
 Feel free to use the included configuration profiles. Keep in mind they will not reflect your organization's name if someone views them in System Preferences. Instead, they will display **Talking Moose Industries Unsigned**.
 
-If you'd like your configuration profile to reflect your organization's name, use a Mobile Device Management (MDM) server such as Apple’s Profile Manager or JAMF Software’s Casper Suite, to create a new profile with a custom payload. Upload the com.microsoft.Outlook.plist file to the custom payload. (Optionally, upload any of the other plist files from the Extras folder for Excel, PowerPoint and Word to disable their first run windows. These aren't required but provided as a convenience.)
+If you'd like your configuration profile to reflect your organization's name, use a Mobile Device Management (MDM) server such as Apple’s Profile Manager, JAMF Software’s Casper Suite or FileWave's Profile Manager, to create a new profile with a custom payload. Upload the com.microsoft.Outlook.plist file to the custom payload. (Optionally, upload any of the other plist files from the Extras folder for Excel, PowerPoint and Word to disable their first run windows. These aren't required but provided as a convenience.)
 
 ![General payload](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/generalpayload.png)
 

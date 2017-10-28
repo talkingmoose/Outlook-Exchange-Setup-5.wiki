@@ -1,4 +1,4 @@
-Locate the **Package for Deployment** app in:  
+Locate the **Package for Deployment.zip** file and double-click to unzip it:  
 `Outlook Exchange Setup 5 > Package`
 
 Double-click the app and follow the prompts.
@@ -24,3 +24,14 @@ Note: The **Package for Deployment** app may display a message that it cannot fi
 ![Package folder hierarchy](https://raw.githubusercontent.com/wiki/talkingmoose/Outlook-Exchange-Setup-5/images/rootfoldernotfoundpng.png)
 
 Work around this issue by moving the **Package for Deployment** app out of the Package folder to a new location such as Desktop. Run the app again and navigate back to the Package folder. Choose this location while displaying the ROOT and Scripts folders.
+
+If macOS continues to block running the **Package for Deployment** app, run the following commands in Terminal (replacing the package information in the first three lines with your own). Since these commands don't affect change on your Mac, they don't require sudo.
+
+	packageName="Outlook Exchange Setup 5"
+	packageIdentifier="net.talkingmoose.OutlookExchangeSetup5"
+	packageVersion="1.0.0"
+
+	folderPath=$( dirname '/path/to/ROOT' ) # fill this path by dragging and dropping the ROOT folder from this project's folder here
+	find "$folderPath" -name .DS_Store -delete
+
+	pkgbuild --identifier "$packageIdentifier" --version "$packageVersion" --scripts "$folderPath/Scripts" --root "$folderPath/ROOT" "$folderPath/$packageName.pkg"

@@ -1,3 +1,9 @@
+**5.5.1**
+
+* Fixed a bug where the AppleScript would fail reporting 'error "The variable emailAddress is not defined." number -2753 from emailAddress'. Thanks to @macm on the MacAdmins Slack team for allowing me to troubleshoot with him. (Who was that mac Man?)
+* Zipped the 'Package for Deployment.app' file in an effort to prevent macOS from preventing it from opening.
+* Updated wiki instructions for creating distribution package to include Terminal commands if the Package for Deployment app does not work.
+
 **5.5.0**
 
 * Added new property "useEmailForUsername" for Office 365 and similar mail systems where the username is the same as the email address.

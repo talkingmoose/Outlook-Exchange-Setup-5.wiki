@@ -1,4 +1,4 @@
-1. Download the script and accompanying files.  
+1. Visit the following link and click the green Clone or download button > Download ZIP to download the script and accompanying files.  
   [https://github.com/talkingmoose/Outlook-Exchange-Setup-5](https://github.com/talkingmoose/Outlook-Exchange-Setup-5)
 
 2. Locate the **Outlook Exchange Setup 5.5.0.scpt** AppleScript found in:  

@@ -1,7 +1,10 @@
 **5.5.2**
 
 * Updated extra file com.microsoft.Outlook.plist and optional Microsoft Outlook 2016 First Run Unsigned.mobileconfig to include OverrideAccountConfigurationWindow key and set it to true.
-* Corrected postinstall script to use built-in cd command instead of /usr/bin/cd. This was preventing the script from installing the Microsoft Outlook 2016 First Run.mobileconfig file.
+* Fixed postinstall script to use built-in cd command instead of /usr/bin/cd. This was preventing the script from installing the Microsoft Outlook 2016 First Run.mobileconfig file.
+* Fixed shebang in OutlookExchangeSetupLaunchAgent.sh file.
+* Added full path to /private/tmp in folder structure.
+* Added full path to /private/tmp in postinstall script.
 * Added logging to indicate whether setting Microsoft Outlook 2016 to work offline/online succeeded.
 
 **5.5.1**

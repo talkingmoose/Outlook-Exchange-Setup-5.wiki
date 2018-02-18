@@ -1,3 +1,9 @@
+**5.5.2**
+
+* Updated extra file com.microsoft.Outlook.plist and optional Microsoft Outlook 2016 First Run Unsigned.mobileconfig to include OverrideAccountConfigurationWindow key and set it to true.
+* Corrected postinstall script to use built-in cd command instead of /usr/bin/cd. This was preventing the script from installing the Microsoft Outlook 2016 First Run.mobileconfig file.
+* Added logging to indicate whether setting Microsoft Outlook 2016 to work offline/online succeeded.
+
 **5.5.1**
 
 * Fixed a bug where the AppleScript would fail reporting 'error "The variable emailAddress is not defined." number -2753 from emailAddress'. Thanks to @macm on the MacAdmins Slack team for allowing me to troubleshoot with him. (Who was that mac Man?)

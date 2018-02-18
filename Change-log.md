@@ -6,6 +6,7 @@
 * Added full path to /private/tmp in folder structure.
 * Added full path to /private/tmp in postinstall script.
 * Added logging to indicate whether setting Microsoft Outlook 2016 to work offline/online succeeded.
+* Updated README.
 
 **5.5.1**
 

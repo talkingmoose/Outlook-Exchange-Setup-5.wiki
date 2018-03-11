@@ -1,3 +1,8 @@
+**5.5.3**
+
+* Reverted Active Directory server lookups to use NetBIOS domain and full path to user instead of /Search. This is more work but more reliable.
+* Added additional logging to Outlook Exchange Setup 5.5.3.scpt.
+
 **5.5.2**
 
 * Updated extra file com.microsoft.Outlook.plist and optional Microsoft Outlook 2016 First Run Unsigned.mobileconfig to include OverrideAccountConfigurationWindow key and set it to true.

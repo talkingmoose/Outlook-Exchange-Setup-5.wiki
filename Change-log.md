@@ -1,3 +1,7 @@
+**5.5.4**
+
+* Corrected parsing of email address from Active Directory. Was using "dsAttrTypeNative:mail:" and should have been "EMailAddress:". This was causing the script to fail silently.
+
 **5.5.3**
 
 * Reverted Active Directory server lookups to use NetBIOS domain and full path to user instead of /Search. This is more work but more reliable.

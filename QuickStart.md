@@ -9,4 +9,4 @@
 `Outlook Exchange Setup 5 > Package`  
 
 5. Double-click the app and follow the prompts to create an Apple Installer package with all the necessary components for deployment.  
-6. Distribute the package to Mac workstations using any tool that supports deploying Apple Installer packages such as Apple Remote Desktop, Casper, FileWave or munki.
+6. Distribute the package to Mac workstations using any tool that supports deploying Apple Installer packages such as Apple Remote Desktop, Jamf, FileWave or munki.
